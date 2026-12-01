@@ -1,0 +1,4 @@
+# Submit a case
+Use the distributing repository's GitHub Issues. Limit the entire case to 4 KiB, one server named example and a single JSON object. Include only the fields needed. Replace hostnames with example.invalid, command names with example and argument values with synthetic placeholders. Omit credentials, environment values from real systems, URLs for real systems, private paths, original configurations and executable submissions. If sanitizing loses the behavior, stop before posting.
+
+Include the release checksum, expected verdict and rationale, actual issue code or exit status, and whether it affected a decision. State that the fixture is synthetic, you consent to public review and reproduction, and whether you want additional attribution. An existing receipt is optional. A maintainer checks size, format and provenance before passing reviewed data only to the local scanner. A second operator's reuse is tracked separately.

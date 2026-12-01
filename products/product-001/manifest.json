@@ -1,0 +1,14 @@
+{
+  "name": "buddylists-mcp-lint",
+  "scanner_version": "0.1.1-candidate",
+  "packaging_revision": 1,
+  "python": "3.9+",
+  "entrypoint": "python mcp_lint.py FILE",
+  "input_max_bytes": 262144,
+  "servers_max": 128,
+  "network_required": false,
+  "dependencies": [],
+  "verification": "python -m unittest -v",
+  "intake": "GitHub Issues, reviewed synthetic JSON only",
+  "source_kit_sha256": "0faedbe389346ca3bf374c1d8001ca970e73bcf4e412382b93350f3396019ac3"
+}
